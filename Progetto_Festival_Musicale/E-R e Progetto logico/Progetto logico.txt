@@ -1,0 +1,7 @@
+ARTISTA(id_artista (PK), nome, genere, nazione)
+
+PALCO(id_palco (PK), nome, capienza)
+
+ESIBIZIONE(id_esibizione (PK),  data_evento, ora_inizio, ora_fine, id_artista (FK), id_palco (FK))
+	id_palco REFERENCES PALCO
+	id_artista REFERENCES ARTISTA
